@@ -9,4 +9,6 @@ Este es un proyecto sencillo desarrollado con HTML, CSS y JavaScript creado por 
 
 <h2> Como usarlo: </h2>
 
-<img width="450" height="277" alt="amigo-secreto" src="https://github.com/user-attachments/assets/e74c1a75-e6ec-4188-ba04-77ceafaab499" />
+<img width="34" height="35" alt="play_circle_outline" src="https://github.com/user-attachments/assets/32779a66-d7a8-4f85-973f-cfb654fe1d84" />
+<img width="450" height="277" alt="amigo-secreto" src="https://github.com/user-attachments/assets/b76254e2-5936-4c8c-9aff-b92e9d54984b" />
+
